@@ -1,6 +1,6 @@
-# Hi, I'm Abdul Saleem 👋
+# I turn AI ideas into working apps
 
-**AI Consultant & Builder.** I take AI from idea to working product, then help teams do the same.
+**Hi, I'm Abdul Saleem, an AI consultant and builder.** I take products from first idea to launch, then help teams do the same.
 
 I've built apps for project management, journaling, language learning and children's bedtime stories.
 Through [AI2ALL](https://www.ai2all.online/), I run hands-on workshops where teams turn AI buzzwords into use cases they can act on.
