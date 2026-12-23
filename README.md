@@ -1,4 +1,4 @@
-# I turn AI ideas into working apps
+# I solve real problems with working AI apps
 
 **Hi, I'm Abdul Saleem, an AI consultant and builder.** I take products from first idea to launch, then help teams do the same.
 
